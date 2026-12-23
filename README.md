@@ -33,7 +33,8 @@ The ONLYOFFICE App for Box supports the following file formats:
 | OOXML (DOCX, XLSX, PPTX)                     | Full editing in ONLYOFFICE    | —                                     |
 | ODT, ODP, ODS, TXT, CSV, RTF, EPUB, FB2      | View-only or limited editing  | Convert to OOXML for reliable editing |
 | DOC, XLS, PPT, DOT, ET, FODP, HTM, POT, etc. | View-only or convert to OOXML | Editing requires conversion           |
-| PDF, DJVU, OXPS                              | View-only                     | No editing support                    |
+| PDF                                          | Editable                      | Opens in the ONLYOFFICE PDF Editor    |
+| DJVU, OXPS, XPS                              | View-only                     | No editing support                    |
 
 > ⚠️ **Tip:** Non-OOXML formats may display layout differences or data loss when edited.
 
